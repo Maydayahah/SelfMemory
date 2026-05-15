@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Mayday (iOS Simulator / Web)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=API_BASE_URL=http://localhost:8000/v1"
+      ]
+    },
+    {
+      "name": "Mayday (Android Emulator)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=API_BASE_URL=http://10.0.2.2:8000/v1"
+      ]
+    },
+    {
+      "name": "Mayday (Production)",
+      "request": "launch",
+      "type": "dart",
+      "args": [
+        "--dart-define=API_BASE_URL=https://api.mayday.app/v1"
+      ]
+    }
+  ]
+}
